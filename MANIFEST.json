@@ -1,0 +1,38 @@
+{
+  "artifact": "Scale-Bridge Calculus original Lean source",
+  "author": "Christopher Bryan",
+  "original_source": {
+    "file": "SBC.lean",
+    "bytes": 69385,
+    "lines": 1576,
+    "sha256": "e86f23e172cc8d75b228f48505d2747c83f36455c75e7190d8267757da23b4fb",
+    "git_blob_sha1": "90859be01347d3711ab9491a2d5c37b78bdd0fe8"
+  },
+  "reproduction": {
+    "date": "2026-12-25",
+    "compiler": "Lean 4.29.0-rc8",
+    "lean_commit": "513160ea59dfd60defec325636bbc5215a8a6e7e",
+    "lean_official_release_sha256": "23e4a236364a66ce7da914413c9295b7b4dd17e25aebe877560713e3c5a7e0c6",
+    "mathlib_commit": "4933b980c2aa7e78c8102ee2c8afaaf0fb790c37",
+    "original_compile_exit": 0,
+    "original_stderr_stdout_bytes": 0,
+    "axiom_audit_exit": 0,
+    "explicit_theorem_lemma_count": 145,
+    "axiom_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "file_sha256": {
+    "LICENSE": "2dd0bc5f907a2bb6b17f05ec259a2d65b958d54aa8dca763c303c12b90fab54f",
+    "NOTICE.md": "693fd21ecdd8738d946fcb9f4f3c78bf506c02d01e13346b146702d4eaf5ba8f",
+    "README.md": "2a5946897b16f5a7b443f960d4f51fc95dd65c5a88c3184d5f6b541724f24a12",
+    "SBC.lean": "e86f23e172cc8d75b228f48505d2747c83f36455c75e7190d8267757da23b4fb",
+    "axiom-audit.log": "40999a8907b2d58738f1c22278264e5fb05e9b832b083d73f9444ac895190c9b",
+    "axiom-declarations.txt": "966249c1c5b1e65e08e6b0d667847fddfb7b7ea1640f62da2fe6247db1763d41",
+    "compile.log": "d71cea4d1afdb7f644d401b30a74d2613b0ceb47576d4c48a14f1eeef2fe0c52",
+    "verify.sh": "3fde7df06d3ff14d555126ebfb199eed9fc48cf802ce82bb09191346753aef01"
+  },
+  "scope": "Exact original source and independent verification evidence only. No third-party source, private history, or broad mathematical novelty claim."
+}
